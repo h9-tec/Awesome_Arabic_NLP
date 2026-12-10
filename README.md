@@ -454,7 +454,6 @@ Models · Datasets · Tools · Research · Companies
 | **arabicprocess** | Python library for Arabic preprocessing | [![PyPI](https://img.shields.io/badge/-PyPI-3775A9?logo=pypi&logoColor=white)](https://pypi.org/project/arabicprocess/) |
 | **MADAMIRA** | Morphological analysis, diacritization, POS tagging | [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/computational-approaches-to-modeling-language-lab/research/morphological-analysis-of-arabic.html) |
 | **shamy-arabic-nlp** | Normalization, Arabizi (Latin chat Arabic) to Arabic script, dialect baseline | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/omarelshamy25x/shamy-arabic-nlp) |
-| **shamy-hijri** | Umm al-Qura Hijri to Gregorian conversion and back | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/omarelshamy25x/shamy-hijri) |
 
 ### 📚 Specialized Libraries
 
@@ -465,6 +464,7 @@ Models · Datasets · Tools · Research · Companies
 | **arabic-stop-words** | Largest list of Arabic stop words | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/mohataher/arabic-stop-words) |
 | **qawafi** | Arabic poetry analysis | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/ARBML/qawafi) |
 | **arabic_vocalizer** | Deep-learning diacritization (ONNX format) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/nipponjo/arabic_vocalizer) |
+| **shamy-hijri** | Umm al-Qura Hijri ⇄ Gregorian date conversion, Arabic and English month names | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/omarelshamy25x/shamy-hijri) |
 
 ### 🌍 Translation
 
