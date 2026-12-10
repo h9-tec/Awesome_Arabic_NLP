@@ -639,6 +639,7 @@ Models · Datasets · Tools · Research · Companies
 |:---|:---|
 | [01walid/awesome-arabic](https://github.com/01walid/awesome-arabic) | Awesome projects, libraries, and resources for Arabic |
 | [Curated-Awesome-Lists/awesome-arabic-nlp](https://github.com/Curated-Awesome-Lists/awesome-arabic-nlp) | Comprehensive Arabic NLP resources |
+| [diwan-ai/diwan](https://github.com/diwan-ai/diwan) | Bilingual (Arabic/English) directory of Arabic and MENA AI resources, with a JSON index and an MCP server |
 | [MoroccoAI/Arabic-Darija-NLP-Resources](https://github.com/MoroccoAI/Arabic-Darija-NLP-Resources) | Moroccan Arabic dialect NLP resources |
 | [NNLP-IL/Arabic-Resources](https://github.com/NNLP-IL/Arabic-Resources) | Comprehensive Arabic NLP resource list |
 
