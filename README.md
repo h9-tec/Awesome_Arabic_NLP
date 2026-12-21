@@ -113,6 +113,7 @@ Models · Datasets · Tools · Research · Companies
 | **AraDiCE** | Benchmarks for dialectal and cultural capabilities of LLMs | [![Paper](https://img.shields.io/badge/-Paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2409.11404) |
 | **Open Universal Arabic ASR Leaderboard** | Multi-dialectal Arabic speech recognition benchmark | [![HF](https://img.shields.io/badge/-Leaderboard-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard) |
 | **KITAB-Bench** | Arabic OCR benchmark: 8,809 samples, 9 domains, 36 sub-domains (MBZUAI) | [![HF](https://img.shields.io/badge/-Dataset-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/MBZUAI/KITAB-Bench) |
+| **Gulf Text-to-SQL Bench** | Text-to-SQL benchmark: the same questions in English, MSA and Gulf dialect, scored by SQL execution accuracy | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/usmanbilytica/arabic-text-to-sql-bench) |
 
 <div align="right"><a href="#-table-of-contents">⬆ Back to Top</a></div>
 
@@ -220,6 +221,7 @@ Models · Datasets · Tools · Research · Companies
 | **arat5-dialects-translation** | Dialect→MSA | AraT5 dialect translation | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/PRAli22/arat5-arabic-dialects-translation) |
 | **Masrawy Translator** | EN→Egyptian Arabic | 150K+ rows, 10M+ tokens, Egyptian dialect | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/NAMAA-Space/masrawy-english-to-egyptian-arabic-translator-v2.9) |
 | **GLiNER Arabic** | Named Entity Recognition | Plug-and-play Arabic NER (NAMAA-Space) | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/NAMAA-Space/gliner_arabic-v2.1) |
+| **decima-pii** | PII Detection | Personal data in Arabic dialects, Arabizi and Arabic-Indic digits (Gulf/Egyptian IDs, IBANs, phones) | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/amyrmahdy/decima-pii) |
 
 <div align="right"><a href="#-table-of-contents">⬆ Back to Top</a></div>
 
@@ -443,6 +445,7 @@ Models · Datasets · Tools · Research · Companies
 
 | Tool | Description | Link |
 |:---|:---|:---:|
+| **araclean** | Offset-preserving Arabic text normalization and cleaning ([docs](https://mhdmartini.github.io/araclean/latest/guides/offset-preserving/)) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/MhdMartini/araclean) |
 | **camel_tools** | Suite of Arabic NLP tools (morphology, POS, NER, etc.) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/CAMeL-Lab/camel_tools) |
 | **Farasa** | Fast and accurate Arabic text processing toolkit | [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://farasa.qcri.org/) |
 | **SinaTools** | Open source toolkit by SinaLab (Python APIs, CLI) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/SinaLab/sinatools) |
@@ -450,9 +453,14 @@ Models · Datasets · Tools · Research · Companies
 | **PyArabic** | Python package for Arabic text manipulation | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/linuxscout/pyarabic) |
 | **tnkeeh** | Arabic text cleaning, normalization, preprocessing | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/ARBML/tnkeeh) |
 | **Maha** | Text processing library for Arabic text | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/TRoboto/Maha) |
+| **Basair Arabic Search** | Offline Arabic normalization and text search for Kotlin, Java and Android | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/Hassan-Algohharey/basair-arabic-search) |
 | **Mishkal** | Arabic text diacritizer (rule-based) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/linuxscout/mishkal) |
 | **arabicprocess** | Python library for Arabic preprocessing | [![PyPI](https://img.shields.io/badge/-PyPI-3775A9?logo=pypi&logoColor=white)](https://pypi.org/project/arabicprocess/) |
+| **arabic-search-lite** | Arabic normalization for search (diacritics, tatweel, alef/yaa/taa marbuta/hamza); Python + JavaScript, MIT | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/musaed300/arabic-search-lite) |
 | **MADAMIRA** | Morphological analysis, diacritization, POS tagging | [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/computational-approaches-to-modeling-language-lab/research/morphological-analysis-of-arabic.html) |
+| **Wuduh** | Offline Arabic plain-language document gate with auditable RTL reports (BAREC QWK 0.711) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/sharifalmahmodi/wuduh-arabic-plain-language) |
+| **arabic-core** | TypeScript/JS: tashkeel removal, normalization, digit conversion, grammatical number-to-words, Hijri dates | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/getkirnu/arabic-core) |
+| **shamy-arabic-nlp** | Normalization, Arabizi (Latin chat Arabic) to Arabic script, dialect baseline | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/omarelshamy25x/shamy-arabic-nlp) |
 
 ### 📚 Specialized Libraries
 
@@ -463,7 +471,9 @@ Models · Datasets · Tools · Research · Companies
 | **arabic-stop-words** | Largest list of Arabic stop words | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/mohataher/arabic-stop-words) |
 | **qawafi** | Arabic poetry analysis | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/ARBML/qawafi) |
 | **arabic_vocalizer** | Deep-learning diacritization (ONNX format) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/nipponjo/arabic_vocalizer) |
-| **takhrij** | Offline Rust/WASM Arabic scriptural & citation verification (Quran, hadith, phonetics) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/codercor/takhrij) |
+| **arabic-writing-skill** | Arabic proofreading skill for AI tools: spelling, grammar, punctuation, style | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/a-khalid/arabic-writing-skill) |
+| **shamy-hijri** | Umm al-Qura Hijri ⇄ Gregorian date conversion, Arabic and English month names | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/omarelshamy25x/shamy-hijri) |
+| **takhrij** | Offline Quran and hadith quotation matching with phonetic search (Rust/WASM) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/codercor/takhrij) |
 
 ### 🌍 Translation
 
@@ -640,6 +650,7 @@ Models · Datasets · Tools · Research · Companies
 |:---|:---|
 | [01walid/awesome-arabic](https://github.com/01walid/awesome-arabic) | Awesome projects, libraries, and resources for Arabic |
 | [Curated-Awesome-Lists/awesome-arabic-nlp](https://github.com/Curated-Awesome-Lists/awesome-arabic-nlp) | Comprehensive Arabic NLP resources |
+| [diwan-ai/diwan](https://github.com/diwan-ai/diwan) | Bilingual (Arabic/English) directory of Arabic and MENA AI resources, with a JSON index and an MCP server |
 | [MoroccoAI/Arabic-Darija-NLP-Resources](https://github.com/MoroccoAI/Arabic-Darija-NLP-Resources) | Moroccan Arabic dialect NLP resources |
 | [NNLP-IL/Arabic-Resources](https://github.com/NNLP-IL/Arabic-Resources) | Comprehensive Arabic NLP resource list |
 
