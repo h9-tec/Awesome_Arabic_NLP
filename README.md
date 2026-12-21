@@ -453,6 +453,7 @@ Models · Datasets · Tools · Research · Companies
 | **PyArabic** | Python package for Arabic text manipulation | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/linuxscout/pyarabic) |
 | **tnkeeh** | Arabic text cleaning, normalization, preprocessing | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/ARBML/tnkeeh) |
 | **Maha** | Text processing library for Arabic text | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/TRoboto/Maha) |
+| **Basair Arabic Search** | Offline Arabic normalization and text search for Kotlin, Java and Android | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/Hassan-Algohharey/basair-arabic-search) |
 | **Mishkal** | Arabic text diacritizer (rule-based) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/linuxscout/mishkal) |
 | **arabicprocess** | Python library for Arabic preprocessing | [![PyPI](https://img.shields.io/badge/-PyPI-3775A9?logo=pypi&logoColor=white)](https://pypi.org/project/arabicprocess/) |
 | **arabic-search-lite** | Arabic normalization for search (diacritics, tatweel, alef/yaa/taa marbuta/hamza); Python + JavaScript, MIT | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/musaed300/arabic-search-lite) |
