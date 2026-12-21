@@ -457,6 +457,7 @@ Models · Datasets · Tools · Research · Companies
 | **arabicprocess** | Python library for Arabic preprocessing | [![PyPI](https://img.shields.io/badge/-PyPI-3775A9?logo=pypi&logoColor=white)](https://pypi.org/project/arabicprocess/) |
 | **arabic-search-lite** | Arabic normalization for search (diacritics, tatweel, alef/yaa/taa marbuta/hamza); Python + JavaScript, MIT | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/musaed300/arabic-search-lite) |
 | **MADAMIRA** | Morphological analysis, diacritization, POS tagging | [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/computational-approaches-to-modeling-language-lab/research/morphological-analysis-of-arabic.html) |
+| **Wuduh** | Offline Arabic plain-language document gate with auditable RTL reports (BAREC QWK 0.711) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/sharifalmahmodi/wuduh-arabic-plain-language) |
 
 ### 📚 Specialized Libraries
 
