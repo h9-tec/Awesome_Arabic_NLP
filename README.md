@@ -460,6 +460,7 @@ Models · Datasets · Tools · Research · Companies
 | **MADAMIRA** | Morphological analysis, diacritization, POS tagging | [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://nyuad.nyu.edu/en/research/faculty-labs-and-projects/computational-approaches-to-modeling-language-lab/research/morphological-analysis-of-arabic.html) |
 | **Wuduh** | Offline Arabic plain-language document gate with auditable RTL reports (BAREC QWK 0.711) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/sharifalmahmodi/wuduh-arabic-plain-language) |
 | **arabic-core** | TypeScript/JS: tashkeel removal, normalization, digit conversion, grammatical number-to-words, Hijri dates | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/getkirnu/arabic-core) |
+| **shamy-arabic-nlp** | Normalization, Arabizi (Latin chat Arabic) to Arabic script, dialect baseline | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/omarelshamy25x/shamy-arabic-nlp) |
 
 ### 📚 Specialized Libraries
 
@@ -471,6 +472,7 @@ Models · Datasets · Tools · Research · Companies
 | **qawafi** | Arabic poetry analysis | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/ARBML/qawafi) |
 | **arabic_vocalizer** | Deep-learning diacritization (ONNX format) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/nipponjo/arabic_vocalizer) |
 | **arabic-writing-skill** | Arabic proofreading skill for AI tools: spelling, grammar, punctuation, style | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/a-khalid/arabic-writing-skill) |
+| **shamy-hijri** | Umm al-Qura Hijri ⇄ Gregorian date conversion, Arabic and English month names | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/omarelshamy25x/shamy-hijri) |
 
 ### 🌍 Translation
 
