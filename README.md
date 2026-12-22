@@ -306,6 +306,7 @@ Models · Datasets · Tools · Research · Companies
 | **PaddleOCR** | High-performance multilingual OCR with Arabic support | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/PaddlePaddle/PaddleOCR) |
 | **EasyOCR** | Ready-to-use OCR with Arabic support (80+ languages) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/JaidedAI/EasyOCR) |
 | **Tesseract OCR** | Open-source OCR engine with Arabic language packs | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/tesseract-ocr/tesseract) |
+| **ArabPDF OCR** | Free in-browser Arabic OCR for scanned PDFs (tesseract.js), no upload | [![Website](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://arabpdf.com/ocr-pdf) |
 
 ### 📊 Arabic OCR Datasets & Benchmarks
 
