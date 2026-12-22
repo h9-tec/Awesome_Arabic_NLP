@@ -463,8 +463,8 @@ Models · Datasets · Tools · Research · Companies
 | **arabic-stop-words** | Largest list of Arabic stop words | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/mohataher/arabic-stop-words) |
 | **qawafi** | Arabic poetry analysis | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/ARBML/qawafi) |
 | **arabic_vocalizer** | Deep-learning diacritization (ONNX format) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/nipponjo/arabic_vocalizer) |
-| **arabic-pdf-rag** | Offline Arabic PDF extraction, logical RTL restoration, OCR cleaning, and RAG chunking (PyPI + MCP) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/m0shaban/arabic-pdf-rag) |
-| **arabic-docx-healer** | ECMA-376 OpenXML RTL layout repair, table geometry fixes, and safe Arabic-Indic digits for `.docx` (PyPI + MCP) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/m0shaban/arabic-docx-healer) |
+| **arabic-pdf-rag** | Offline text extraction from PDFs with a text layer, RTL restoration, OCR text cleanup and RAG chunking (PyPI + MCP) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/m0shaban/arabic-pdf-rag) |
+| **arabic-docx-healer** | RTL layout repair, table geometry fixes and optional Arabic-Indic digit conversion for DOCX files (PyPI + MCP) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/m0shaban/arabic-docx-healer) |
 
 ### 🌍 Translation
 
