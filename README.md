@@ -474,6 +474,7 @@ Models · Datasets · Tools · Research · Companies
 | **arabic_vocalizer** | Deep-learning diacritization (ONNX format) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/nipponjo/arabic_vocalizer) |
 | **arabic-writing-skill** | Arabic proofreading skill for AI tools: spelling, grammar, punctuation, style | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/a-khalid/arabic-writing-skill) |
 | **shamy-hijri** | Umm al-Qura Hijri ⇄ Gregorian date conversion, Arabic and English month names | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/omarelshamy25x/shamy-hijri) |
+| **arabic-itn** | Rule-based normalization of spoken Arabic numbers, phone numbers, amounts, dates and emails in ASR transcripts | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/sohaibt/arabic-itn) |
 
 ### 🌍 Translation
 
