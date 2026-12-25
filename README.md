@@ -640,6 +640,7 @@ Models · Datasets · Tools · Research · Companies
 | **SambaNova Systems** | USA | Arabic language adaptation | SambaLingo Arabic models | [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://sambanova.ai/) |
 | **Mawdoo3** | Jordan / Saudi | Arabic AI & content, NLP toolkit | Arabic LLMs, largest Arabic website, Saudi expansion | [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://mawdoo3.com/) |
 | **Maqsam** | Jordan / MENA | Arabic speech AI, call center AI | Arabic dialect STT, AI voice bots, surpasses Google/Microsoft | [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://maqsam.com/) |
+| **Fileverity** | Canada | Arabic AI-text detection, document forensics | Veread AI-text detector, Arabic grammar and plagiarism checks, document fraud checks | [![Web](https://img.shields.io/badge/-Website-4285F4?logo=googlechrome&logoColor=white)](https://fileverity.com/ar) |
 
 <div align="right"><a href="#-table-of-contents">⬆ Back to Top</a></div>
 
