@@ -114,7 +114,7 @@ Models · Datasets · Tools · Research · Companies
 | **Open Universal Arabic ASR Leaderboard** | Multi-dialectal Arabic speech recognition benchmark | [![HF](https://img.shields.io/badge/-Leaderboard-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard) |
 | **KITAB-Bench** | Arabic OCR benchmark: 8,809 samples, 9 domains, 36 sub-domains (MBZUAI) | [![HF](https://img.shields.io/badge/-Dataset-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/MBZUAI/KITAB-Bench) |
 | **Gulf Text-to-SQL Bench** | Text-to-SQL benchmark: the same questions in English, MSA and Gulf dialect, scored by SQL execution accuracy | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/usmanbilytica/arabic-text-to-sql-bench) |
-| **khidma-bench** | Tool-using customer-service agent benchmark in Gulf, Egyptian and MSA (tau-bench style, graded by final database state) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/iam-kyuubi/khidma-bench) |
+| **khidma-bench** | Tool-using customer-service agent benchmark in Gulf, Egyptian and MSA (tau-bench style; scored on final database state, customer-facing replies and handoffs) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/iam-kyuubi/khidma-bench) |
 
 <div align="right"><a href="#-table-of-contents">⬆ Back to Top</a></div>
 
@@ -463,7 +463,7 @@ Models · Datasets · Tools · Research · Companies
 | **Wuduh** | Offline Arabic plain-language document gate with auditable RTL reports (BAREC QWK 0.711) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/sharifalmahmodi/wuduh-arabic-plain-language) |
 | **arabic-core** | TypeScript/JS: tashkeel removal, normalization, digit conversion, grammatical number-to-words, Hijri dates | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/getkirnu/arabic-core) |
 | **shamy-arabic-nlp** | Normalization, Arabizi (Latin chat Arabic) to Arabic script, dialect baseline | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/omarelshamy25x/shamy-arabic-nlp) |
-| **nass-mcp** | MCP server with Arabic text tools (normalization, MSA/Egyptian/Gulf dialect detection, BM25 folder search, Hijri dates, numbers to words), each benchmarked on public data | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/iam-kyuubi/nass-mcp) |
+| **nass-mcp** | MCP server with Arabic text tools (normalization, MSA/Egyptian/Gulf dialect detection, BM25 folder search, Hijri dates, numbers to words), with public-data benchmarks for the measurable tools | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/iam-kyuubi/nass-mcp) |
 
 ### 📚 Specialized Libraries
 
