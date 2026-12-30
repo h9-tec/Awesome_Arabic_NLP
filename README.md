@@ -114,6 +114,7 @@ Models · Datasets · Tools · Research · Companies
 | **Open Universal Arabic ASR Leaderboard** | Multi-dialectal Arabic speech recognition benchmark | [![HF](https://img.shields.io/badge/-Leaderboard-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/spaces/elmresearchcenter/open_universal_arabic_asr_leaderboard) |
 | **KITAB-Bench** | Arabic OCR benchmark: 8,809 samples, 9 domains, 36 sub-domains (MBZUAI) | [![HF](https://img.shields.io/badge/-Dataset-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/MBZUAI/KITAB-Bench) |
 | **Gulf Text-to-SQL Bench** | Text-to-SQL benchmark: the same questions in English, MSA and Gulf dialect, scored by SQL execution accuracy | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/usmanbilytica/arabic-text-to-sql-bench) |
+| **MizanBench v2.0** | 100% deterministic, zero-judge Pan-GCC & Arabic benchmark (18 domains, 360 public items: 6-nation GCC statutory law, 4-dialect Z3 logic, Arabic coding TCW, `% AR CoT` audit & RTL prompt-injection defense; Apache-2.0) | [![HF](https://img.shields.io/badge/-Leaderboard-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/spaces/MizanBench/Leaderboard) [![Dataset](https://img.shields.io/badge/-Dataset-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/MizanBench/MizanBench-v2) [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/abdulrahimiqbal/mizanbench) |
 
 <div align="right"><a href="#-table-of-contents">⬆ Back to Top</a></div>
 
@@ -171,6 +172,7 @@ Models · Datasets · Tools · Research · Companies
 | **GemmAr** | 7B | ClusterlabAi | Gemma Arabic instruction-tuned on InstAr-500k | [![Paper](https://img.shields.io/badge/-Paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2407.02147) |
 | **LlamAr** | 8B | ClusterlabAi | LLaMA 3 Arabic instruction-tuned on InstAr-500k | [![Paper](https://img.shields.io/badge/-Paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2407.02147) |
 | **Calme 2.2** | 72B | MaziyarPanahi | Qwen2-based, strong OALL performance | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MaziyarPanahi/calme-2.2-qwen2-72b) |
+| **Rolu-Arabic-9B-v2** | 9B | Rolu Labs | Apache-2.0 Qwen3.5-9B RLVR LoRA; #1 `<=10B` on MizanBench v2.0 (75.56%), 99.98% native Arabic `<think>`, 100% RTL prompt-injection defense, zero OOD forgetting | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Rahimiqbal/Rolu-Arabic-9B-v2) |
 
 ### 🌐 Multimodal Models
 
