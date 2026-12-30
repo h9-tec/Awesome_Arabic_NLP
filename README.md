@@ -252,6 +252,7 @@ Models · Datasets · Tools · Research · Companies
 | **KalemaTech Arabic STT** | Whisper-small optimized for Arabic STT | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Salama1429/KalemaTech-Arabic-STT-ASR-based-on-Whisper-Small) |
 | **Voxtral Mini** | Mistral's speech model, 3B, Arabic support, Apache 2.0 | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/mistralai/Voxtral-Mini-3B-2507) |
 | **Klaam** | Arabic ASR/TTS/classification library (MSA + Egyptian) | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/ARBML/klaam) |
+| **Lansy-ASR-Arabic-v1** | Arabic dialects with English code-switching, 0.76B, streaming, runs on CPU, non-commercial research license | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/collabo-tech/Lansy-ASR-Arabic-v1) |
 
 ### 🔊 Text-to-Speech (TTS)
 
