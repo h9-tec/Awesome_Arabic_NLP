@@ -172,7 +172,7 @@ Models · Datasets · Tools · Research · Companies
 | **GemmAr** | 7B | ClusterlabAi | Gemma Arabic instruction-tuned on InstAr-500k | [![Paper](https://img.shields.io/badge/-Paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2407.02147) |
 | **LlamAr** | 8B | ClusterlabAi | LLaMA 3 Arabic instruction-tuned on InstAr-500k | [![Paper](https://img.shields.io/badge/-Paper-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2407.02147) |
 | **Calme 2.2** | 72B | MaziyarPanahi | Qwen2-based, strong OALL performance | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/MaziyarPanahi/calme-2.2-qwen2-72b) |
-| **Rolu-Arabic-9B-v2** | 9B | Rolu Labs | Apache-2.0 Qwen3.5-9B RLVR LoRA; #1 `<=10B` on MizanBench v2.0 (75.56%), 99.98% native Arabic `<think>`, 100% RTL prompt-injection defense, zero OOD forgetting | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Rahimiqbal/Rolu-Arabic-9B-v2) |
+| **Rolu-Arabic-9B-v2** | 9B | Rolu Labs | Apache-2.0 Qwen3.5-9B RLVR LoRA; #1 `<=10B` on MizanBench v2.0 (75.56%), 99.98% native Arabic `<think>`, 100% on MizanBench RTL prompt-injection cases, 67.3% OALL-6 (-0.4 pp vs. base) & 0.0 pp English drop | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Rahimiqbal/Rolu-Arabic-9B-v2) |
 
 ### 🌐 Multimodal Models
 
