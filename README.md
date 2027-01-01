@@ -269,6 +269,9 @@ Models · Datasets · Tools · Research · Companies
 | **tts_arabic (ONNX)** | FastPitch + Mixer-TTS in ONNX for offline Arabic TTS | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/nipponjo/tts_arabic) |
 | **Arabic Tacotron TTS** | End-to-end Arabic TTS based on Tacotron | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/yoosif0/arabic-tacotron-tts) |
 | **Piper TTS** | Fast local neural TTS, Arabic voices available | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/rhasspy/piper) |
+| **Chatterbox Multilingual** | ResembleAI's zero-shot voice cloning TTS, 23 languages including Arabic, MIT | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/ResembleAI/chatterbox) |
+| **NAMAA-Egyptian-TTS** | Egyptian dialect TTS built on Chatterbox Multilingual, reference-audio voice transfer, MIT (NAMAA Community) | [![HF](https://img.shields.io/badge/-Model-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/NAMAA-Space/NAMAA-Egyptian-TTS) |
+| **egyptian-tts-tiny-voca** | ONNX Runtime CPU wrapper for oddadmix's 18 MB tiny-voca Arabic/English code-switching model, no PyTorch | [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/elsayedelmandoh/egyptian-tts-tiny-voca) |
 
 ### 📊 Arabic TTS Datasets & Benchmarks
 
